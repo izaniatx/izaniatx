@@ -32,7 +32,7 @@
 <br>
 
 <p align="center">
-  🐍 Currently deepening Python (OOP, lambdas, Matplotlib) &nbsp;·&nbsp; 🐘 Building with PHP & Laravel
+  🐍 Currently deepening Python &nbsp;·&nbsp;
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:2c5364,50:203a43,100:0f2027&section=footer" />
